@@ -1,4 +1,4 @@
-# get_cookies.py
+#!/bin/env python
 import asyncio, json, os
 from playwright.async_api import async_playwright
 
